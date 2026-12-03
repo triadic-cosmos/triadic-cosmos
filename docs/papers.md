@@ -33,6 +33,7 @@ Triadic Cosmos cosmology, unification, dual time, and physical architecture.
 - #30 Minimal Viable Unification Candidate
 - #35 Dual Time Formalism
 - #47 Triadic Renormalization Group
+- #66 The Triadic Causal Chain
 
 ---
 
