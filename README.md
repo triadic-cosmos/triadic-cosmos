@@ -43,7 +43,7 @@ Licensed under CC BY‑NC‑ND 4.0
 
 - Dual Time
 - Triadic Closure
-- Triadic Renormalization Group
+- Triadic Causal Chain
 
 ---
 
